@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    
+</head>
+<style>
+    
+    .container{
+        width: 400px;
+        height: 500px;
+        background-color: white;
+        margin-left: 35%;
+        margin-top: 04%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 0 5px;
+    }
+    .innercontainer{
+        width: 300px;
+        height: 400px;
+        box-shadow: 0 0 4px;
+        background-color: rgb(241, 114, 136);    
+    }
+.container p{
+    margin-left: 5px;
+    margin-bottom: 0px;
+}
+.innercontainer input{
+    margin-left: 5px;
+}
+.input{
+    margin-left: 5px;
+    display: inline-block;
+}
+.input h4{
+    margin-left: 5px;
+    margin-bottom: 0px;
+}
+/* .maininput{ */
+    
+/* } */
+.input2{
+    text-align: center;
+}
+</style>
+<body>
+        <div class="container">
+            <div class="innercontainer">
+
+                <p> Enter name:</p>
+                <input type="text" name="name" placeholder="name">
+                <br>
+                <p> Enter Email:</p>
+                <input type="email" placeholder="email">
+                <br>
+                <div class="maininput">
+                <div class="input">
+              <h4>  order type:</h4>
+                <input type="radio">node.js project
+                <input type="radio">wordpress site
+            </div>
+                <div class="input input2">
+                <input type="radio">html and css clone
+                <input type="radio">javascript
+            </div>
+        </div>
+            </div>
+        </div>
+    
+</body>
+</html>

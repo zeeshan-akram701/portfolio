@@ -1,0 +1,1 @@
+This website is about the porfolio for the class assignment.You can open it and check from the index.html file.This file is the main file 
