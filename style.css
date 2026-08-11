@@ -420,3 +420,13 @@
     color: black;
   }
   
+
+/* dark mode implemention logic */
+
+.btn-light{
+  color:white;
+  background-color: black;
+  border: none;
+  font-size: large;
+  padding-left: 10px;  
+}
