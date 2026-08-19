@@ -1,25 +1,29 @@
-*{
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+:root{
     --text-color: #faf6f6;
     --link-color: #ffffff;
     --background-color: #121111;
+    --color-i:white;
+    --bg-color:rgb(28, 28, 28);
    
-  }
+}
 
   .light-m{
     --text-color: #000000;
     --link-color: #000000;
     --background-color: white;
+    --color-i:#ff2670;
+    --bg-color:rgb(239, 239, 239);
   }
   
  nav .left{
     font-size: 50px;
   }
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-  
+ 
   html {
     scroll-behavior: smooth;
   }
@@ -235,7 +239,7 @@ nav .right .btn-light {
   }
   
   .links i{
-    color:#ff2c72;
+    color:var(--color-i);
   }
   /* SECTION 3: Testimony */
   .about-section {
@@ -453,11 +457,14 @@ nav .right .btn-light {
     justify-content: center;
     
   }
+
+  /* project section */
   .projects-section{
+    padding-top: 20px;
     font-size: 20px;
     text-align: center;
-    background-color: #ff2c72;
-    border-radius: 50px;
+    background-color: var(--bg-color);
+    /* border-radius: 50px; */
     margin-bottom:40px ;
   }
   .project1{
@@ -467,13 +474,14 @@ nav .right .btn-light {
     margin-left:60px ;
     margin-top: 60px;
     box-shadow: #faf6f6;
-    border-radius: 10px;
+    /* border-radius: 10px; */
     box-shadow: 0 4px 10px rgb(13, 13, 13);
     cursor: pointer;
   }
   .project1 img{
-    box-shadow: 0 0 5px rgb(13, 13, 13);
-    border-radius: 10px;
+    /* box-shadow: 0 0 5px rgb(13, 13, 13); */
+    /* border-radius: 10px; */
+    margin-bottom: 10px;
     cursor: pointer;
   }
   .project1_text{
