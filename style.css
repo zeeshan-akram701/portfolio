@@ -2,6 +2,13 @@
     --text-color: #faf6f6;
     --link-color: #ffffff;
     --background-color: #121111;
+   
+  }
+
+  .light-m{
+    --text-color: #000000;
+    --link-color: #000000;
+    --background-color: white;
   }
   
  nav .left{
@@ -27,42 +34,97 @@
     margin: 0 auto;
   }
   
+
   a {
     color: var(--link-color);
     text-decoration: none;
   }
   
   /* NAVBAR */
-  nav {
+  /* NAVBAR */
+
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-  
+
     padding: 0 50px;
     height: 80px;
-  }
-  
-  nav .left a {
+
+    background-color: var(--background-color);
+
+    transition: 
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* LEFT */
+
+nav .left {
     color: var(--text-color);
+
     font-size: 40px;
     font-weight: 600;
-  }
-  
-  nav .right a {
+}
+
+
+/* RIGHT */
+
+nav .right {
+    display: flex;
+    align-items: center;
+}
+
+
+/* LINKS */
+
+nav .right a {
     color: var(--text-color);
+
     margin: 0 10px;
-  }
-  
-  nav .right a:last-child {
-    color: var(--background-color);
-    background-color: var(--text-color);
-    padding: 5px 15px;
-    border-radius: 5px;
-  }
-  
-  nav .right a span {
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+
+/* ICONS */
+
+nav .right a i {
+    color: var(--text-color);
+}
+
+
+/* LINK TEXT */
+
+nav .right a span {
+    color: var(--text-color);
+
     margin-left: 5px;
-  }
+}
+
+
+/* THEME BUTTON */
+
+nav .right .btn-light {
+    background-color: var(--background-color);
+
+    color: var(--text-color);
+
+    padding: 5px 15px;
+
+    border: 1px solid var(--text-color);
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
   
   /* SECTION 1: Hero */
   .hero-section {
@@ -423,10 +485,10 @@
 
 /* dark mode implemention logic */
 
-.btn-light{
+/* .btn-light{
   color:white;
   background-color: black;
   border: none;
   font-size: large;
   padding-left: 10px;  
-}
+} */
