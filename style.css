@@ -566,62 +566,229 @@ nav .right.active {
     justify-content: center;
     margin-top: 70px;
   }
-  .maindiv{
-    /* background-color: black; */
-    width: 100%;
-    height: auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding-bottom: 40px;
-    flex-wrap: wrap;
-  }
+ 
 
-  /* project section */
-  .projects-section{
-    padding-top: 20px;
-    font-size: 20px;
-    text-align: center;
-    background-color: var(--bg-color);
-    /* border-radius: 50px; */
-    margin-bottom:40px ;
-    /* padding-right: 5px; */
-
-  }
-  .project1{
-    width: 350px;
-    height: 500px;
-    background-color: white;
-    margin-left:60px ;
-    margin-top: 60px;
-    box-shadow: #faf6f6;
-    /* border-radius: 10px; */
-    box-shadow: 0 4px 10px rgb(13, 13, 13);
-    cursor: pointer;
-  }
-  .project1 img{
-    /* box-shadow: 0 0 5px rgb(13, 13, 13); */
-    /* border-radius: 10px; */
-    margin-bottom: 10px;
-    cursor: pointer;
-  }
-  .project1_text{
-      color: rgb(20, 20, 20);
-  }
-.button a{
-    background-color: rgb(253, 110, 110);
-    /* margin: 20px; */
-    padding:20px ;
-   width: 30px;
-    border-radius: 4px;
-  }
-  .word{
-    color: #ff2670;
-  }
-  .black{
-    color: black;
-  }
+  /* ////////////////////////////project section//////////////////////// */
   
+
+  /* =========================
+   PROJECT SECTION
+========================= */
+
+.projects-section {
+  padding: 100px 8%;
+  background-color: var(--bg-color);
+  text-align: center;
+}
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.section-heading span {
+  color: #ff2670;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 40px;
+  margin: 10px 0;
+  color: var(--text-color);
+}
+
+.section-heading p {
+  color: var(--text-color);
+  opacity: 0.7;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   FILTER BUTTONS
+========================= */
+
+.project-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #ff2670;
+  color: var(--text-color);
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: #ff2670;
+  color: white;
+}
+
+
+/* =========================
+   PROJECT GRID
+========================= */
+
+.projects-container {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 30px;
+
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+/* =========================
+   PROJECT CARD
+========================= */
+
+.project-card {
+  background-color: var(--card-color, white);
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  text-align: left;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 15px 30px
+    rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================
+   PROJECT IMAGE
+========================= */
+
+.project-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.08);
+}
+
+
+/* =========================
+   PROJECT CONTENT
+========================= */
+
+.project-content {
+  padding: 25px;
+}
+
+.project-content h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: black;
+}
+
+.project-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: black;
+  opacity: 0.75;
+}
+
+
+/* =========================
+   TECHNOLOGY TAGS
+========================= */
+
+.project-tech {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+
+  margin:
+    20px 0;
+}
+
+.project-tech span {
+  background-color:
+    rgba(255, 38, 112, 0.1);
+
+  color: #ff2670;
+
+  padding:
+    6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 13px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.project-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.live-btn {
+  display: inline-block;
+
+  background-color: #ff2670;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding:
+    10px 20px;
+
+  border-radius: 6px;
+
+  transition: 0.3s ease;
+}
+
+.live-btn:hover {
+  background-color: #e51d5f;
+  transform: translateY(-2px);
+}
 
 /* dark mode implemention logic */
 
