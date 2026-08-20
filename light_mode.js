@@ -27,4 +27,72 @@ light.addEventListener("click",function(){
 });
 
 
+/////////////////////////////////////////////////////////////////
 
+// mobile navbar menu toggle
+
+const menuToggle = document.querySelector("#menu-toggle");
+
+const navRight = document.querySelector("nav .right");
+
+const menuIcon = menuToggle.querySelector("i");
+
+const navLinks = document.querySelectorAll("nav .right a");
+
+
+// Toggle mobile menu
+
+menuToggle.addEventListener("click", function () {
+
+    navRight.classList.toggle("active");
+
+
+    // Check menu state
+
+    if (navRight.classList.contains("active")) {
+
+        menuIcon.classList.remove("fa-bars");
+
+        menuIcon.classList.add("fa-xmark");
+
+        menuToggle.setAttribute(
+            "aria-label",
+            "Close navigation"
+        );
+
+    } else {
+
+        menuIcon.classList.remove("fa-xmark");
+
+        menuIcon.classList.add("fa-bars");
+
+        menuToggle.setAttribute(
+            "aria-label",
+            "Open navigation"
+        );
+
+    }
+
+});
+
+
+// Close menu after clicking a link
+
+navLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navRight.classList.remove("active");
+
+        menuIcon.classList.remove("fa-xmark");
+
+        menuIcon.classList.add("fa-bars");
+
+        menuToggle.setAttribute(
+            "aria-label",
+            "Open navigation"
+        );
+
+    });
+
+});
