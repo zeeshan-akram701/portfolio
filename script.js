@@ -51,3 +51,33 @@ filterButtons.forEach((button) => {
   });
 
 });
+
+////////////////////////////////// back to top button //////////////////////////////
+const backToTop = document.querySelector("#back-to-top");
+
+
+// Show / hide button
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 500) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+});
+
+
+// Scroll to top
+backToTop.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
