@@ -81,3 +81,79 @@ backToTop.addEventListener("click", function () {
     });
 
 });
+
+
+
+
+//////////////////////////////////typing effect code for the hero section ///////////////////
+
+
+const typingText = document.querySelector("#typing-content");
+
+const words = [
+    "Web Developer",
+    "Frontend Developer",
+    "Full Stack Developer",
+    "JavaScript Developer"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+
+function typeEffect() {
+
+    const currentWord = words[wordIndex];
+
+
+    // Typing
+    if (!isDeleting) {
+
+        typingText.textContent =
+            currentWord.substring(0, charIndex + 1);
+
+        charIndex++;
+
+    }
+
+
+    // Deleting
+    else {
+
+        typingText.textContent =
+            currentWord.substring(0, charIndex - 1);
+
+        charIndex--;
+
+    }
+
+
+    // Finished typing
+    if (!isDeleting && charIndex === currentWord.length) {
+
+        isDeleting = true;
+
+    }
+
+
+    // Finished deleting
+    if (isDeleting && charIndex === 0) {
+
+        isDeleting = false;
+
+        wordIndex =
+            (wordIndex + 1) % words.length;
+
+    }
+
+
+    setTimeout(
+        typeEffect,
+        isDeleting ? 90 : 130
+    );
+
+}
+
+
+typeEffect();

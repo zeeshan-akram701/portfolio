@@ -9,6 +9,7 @@
     --background-color: #121111;
     --color-i:white;
     --bg-color:rgb(28, 28, 28);
+    --text-h:white;
    
 }
 
@@ -18,6 +19,7 @@
     --background-color: white;
     --color-i:#ff2670;
     --bg-color:rgb(239, 239, 239);
+    --text-h:black;
   }
   
  nav .left{
@@ -854,4 +856,13 @@ nav .right.active {
 
 #back-to-top:hover {
     transform: translateY(-5px);
+}
+
+
+/* /////////////////////////////////////typing effect ////////////////////////////// */
+
+.type{
+  color:var(--text-h);
+  padding:5px;
+  font-size: 30px;
 }
