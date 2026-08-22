@@ -866,3 +866,22 @@ nav .right.active {
   padding:5px;
   font-size: 30px;
 }
+
+
+/* /////////////////////////////reveal class for the animation of scrolling /////////// */
+
+.reveal {
+    opacity: 0;
+
+    transform: translateY(50px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 1.5s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+
+    transform: translateY(0);
+}

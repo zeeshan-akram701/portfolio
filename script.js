@@ -157,3 +157,35 @@ function typeEffect() {
 
 
 typeEffect();
+
+
+//////////////////////////////////////scroll reveal animation //////////////////////////
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+
+const observer = new IntersectionObserver(
+    function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("show");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }
+);
+
+
+revealElements.forEach(function(element) {
+
+    observer.observe(element);
+
+});
