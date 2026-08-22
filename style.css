@@ -202,10 +202,11 @@ nav .right.active {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 50px;
+    padding: 50px 50px 170px;
     margin: 50px 0;
     margin-bottom: 100px;
     gap: 40px;
+    background-color: var(--bg-color);
   }
   
   .hero-section .text {
