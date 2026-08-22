@@ -885,3 +885,56 @@ nav .right.active {
 
     transform: translateY(0);
 }
+
+
+/* ////////////////////////////////////search feature for the projects section///////////// */
+
+.project-search {
+    position: relative;
+
+    width: min(500px, 90%);
+
+    margin: 0 auto 40px;
+}
+
+.project-search input {
+    width: 100%;
+
+    padding: 14px 45px 14px 18px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 30px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    background-color: var(--background-color);
+
+    color: var(--text-color);
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.project-search input:focus {
+    border-color: #ff2670;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 38, 112, 0.1);
+}
+
+.project-search i {
+    position: absolute;
+
+    top: 50%;
+    right: 15px;
+
+    transform: translateY(-50%);
+
+    color: #ff2670;
+
+    font-size: 18px;
+}

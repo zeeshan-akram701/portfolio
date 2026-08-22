@@ -189,3 +189,43 @@ revealElements.forEach(function(element) {
     observer.observe(element);
 
 });
+
+
+/////////////////////////////////search input field for the projects section //////////////////////////
+
+const searchInput =
+    document.querySelector("#project-search");
+
+const projectCards =
+    document.querySelectorAll(".project-card");
+
+
+searchInput.addEventListener("input", function () {
+
+    const searchValue =
+        searchInput.value.toLowerCase();
+
+
+    projectCards.forEach(function (card) {
+
+        const cardText =
+            card.textContent.toLowerCase();
+
+
+        const matches =
+            cardText.includes(searchValue);
+
+
+        if (matches) {
+
+            card.style.display = "";
+
+        } else {
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+});
