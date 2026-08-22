@@ -55,10 +55,20 @@ nav {
     align-items: center;
 
     padding: 0 50px;
-    height: 80px;
+    height: 70px;
 
-    background-color: var(--background-color);
+    background-color: #a00e3f ;
 
+   /* background: linear-gradient(
+  to right,
+  #a00e3f,
+  #a1204b,
+  #c73767,
+  #a6516d,
+  #b1355e
+); */
+
+    /* #a00e3f   #a1204b #c73767  #a6516d #b1355e*/
     transition:
         background-color 0.3s ease,
         color 0.3s ease;
@@ -70,7 +80,7 @@ nav {
 /* LEFT */
 
 nav .left {
-    color: var(--text-color);
+    color: white;
 
     font-size: 200%;
     font-weight: 600;
@@ -88,7 +98,7 @@ nav .right {
 /* LINKS */
 
 nav .right a {
-    color: var(--text-color);
+    color: white;
 
     margin: 0 10px;
 
@@ -101,14 +111,14 @@ nav .right a {
 /* ICONS */
 
 nav .right a i {
-    color: var(--text-color);
+    color: white;
 }
 
 
 /* LINK TEXT */
 
 nav .right a span {
-    color: var(--text-color);
+    color: white;
 
     margin-left: 5px;
 }
