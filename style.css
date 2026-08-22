@@ -10,6 +10,7 @@
     --color-i:white;
     --bg-color:rgb(28, 28, 28);
     --text-h:white;
+    --nav-color:black;
    
 }
 
@@ -20,6 +21,7 @@
     --color-i:#ff2670;
     --bg-color:rgb(239, 239, 239);
     --text-h:black;
+    --nav-color:#a00e3f;
   }
   
  nav .left{
@@ -153,7 +155,7 @@ nav .right .btn-light {
 
     border: none;
 
-    color: var(--text-color);
+    color: white;
 
     font-size: 1.5rem;
 
@@ -178,7 +180,7 @@ nav .right.active {
 
     padding: 20px;
 
-    background-color: var(--background-color);
+    background-color: #a00e3f;
 
     border: 1px solid var(--text-color);
 
@@ -517,7 +519,7 @@ nav .right.active {
 
         padding: 20px;
 
-        background-color: var(--background-color);
+        background-color: var(--nav-color);
 
         border: 1px solid var(--text-color);
 
