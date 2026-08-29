@@ -11,6 +11,7 @@
     --bg-color:rgb(28, 28, 28);
     --text-h:white;
     --nav-color:black;
+    --git-bg-color:rgb(73, 71, 71);
    
 }
 
@@ -22,6 +23,7 @@
     --bg-color:rgb(239, 239, 239);
     --text-h:black;
     --nav-color:#a00e3f;
+    --git-bg-color:rgb(246, 246, 246);
   }
   
  nav .left{
@@ -988,7 +990,7 @@ nav .right.active {
 .github-card {
     padding: 25px;
 
-    background-color: var(--background-color);
+    background-color: var(--git-bg-color);
 
     border-radius: 15px;
 
