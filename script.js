@@ -229,3 +229,95 @@ searchInput.addEventListener("input", function () {
     });
 
 });
+
+
+
+////////////////////////////////github project integration code for the projects section ////////////////
+
+const githubContainer =
+    document.querySelector("#github-projects-container");
+
+
+async function getGitHubRepos() {
+
+    try {
+
+        const response =
+            await fetch(
+                "https://api.github.com/users/zeeshan-akram701/repos"
+            );
+
+
+        if (!response.ok) {
+
+            throw new Error(
+                "Failed to fetch GitHub repositories"
+            );
+
+        }
+
+
+        const data =
+            await response.json();
+
+
+        githubContainer.innerHTML = "";
+
+
+        data.forEach(function (repo) {
+
+            const card =
+                document.createElement("div");
+
+
+            card.classList.add("github-card");
+
+
+            card.innerHTML = `
+
+                <h3>
+                    ${repo.name}
+                </h3>
+
+                <p>
+                    ${
+                        repo.description ||
+                        "No description available."
+                    }
+                </p>
+
+                <p>
+                    Language:
+                    ${repo.language || "Not specified"}
+                </p>
+
+                <a
+                    href="${repo.html_url}"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    View on GitHub
+
+                </a>
+
+            `;
+
+
+            githubContainer.appendChild(card);
+
+        });
+
+
+    } catch (error) {
+
+        console.error(error);
+
+        githubContainer.innerHTML =
+            "<p>Unable to load GitHub projects.</p>";
+
+    }
+
+}
+
+
+getGitHubRepos();

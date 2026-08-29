@@ -958,3 +958,71 @@ nav .right.active {
 
     font-size: 18px;
 }
+
+
+/* /////////////////////////////////////////github api integeration for the projects section///////////// */
+
+.github-projects {
+    padding: 60px 20px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.github-projects h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#github-projects-container {
+    width: min(1100px, 90%);
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+}
+
+.github-card {
+    padding: 25px;
+
+    background-color: var(--background-color);
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.1);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.github-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.github-card h3 {
+    margin-bottom: 15px;
+}
+
+.github-card p {
+    margin-bottom: 10px;
+}
+
+.github-card a {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    text-decoration: none;
+
+    color: #ff2670;
+
+    font-weight: 600;
+}
